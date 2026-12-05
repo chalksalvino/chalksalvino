@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chalks Alvino — Portfolio</title>
+<meta name="description" content="Senior Solutions Architect and AI Engineer: what Chalks Alvino is building.">
+<meta name="robots" content="noai, noimageai">
+<style>
+:root{
+  --bg:#0F0F12;--card:#1E1E22;--line:rgba(255,255,255,.07);
+  --ink:#F4F4F5;--ink-2:#B4B4BD;--ink-3:#7B7B85;
+  --gold:#FDC950;--teal:#0290CE;--on-gold:#18181B;
+  --display:"Space Grotesk",ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --body:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--ink);text-decoration-color:var(--gold);text-underline-offset:4px}
+a:hover{color:var(--gold)}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+header{padding:28px 0;display:flex;justify-content:space-between;align-items:center}
+.word{font-family:var(--display);font-weight:700;font-size:1.15rem;letter-spacing:-.01em}
+.word span{color:var(--gold)}
+nav a{font-family:var(--mono);font-size:.8rem;margin-left:22px;text-decoration:none;color:var(--ink-2)}
+.hero{padding:72px 0 56px}
+.kicker{font-family:var(--mono);font-size:.8rem;color:var(--gold);letter-spacing:.04em;margin:0 0 18px}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.08;letter-spacing:-.03em;margin:0 0 22px;max-width:16ch}
+h1 em{font-style:normal;color:var(--gold)}
+.lede{color:var(--ink-2);max-width:60ch;margin:0 0 28px;font-size:1.08rem}
+.btn{display:inline-block;font-family:var(--mono);font-size:.85rem;padding:11px 18px;border-radius:8px;text-decoration:none;margin:0 10px 10px 0}
+.btn.primary{background:var(--gold);color:var(--on-gold)}
+.btn.primary:hover{color:var(--on-gold);background:#FED97A}
+.btn.ghost{background:var(--card);color:var(--ink)}
+h2{font-family:var(--display);font-size:1.5rem;letter-spacing:-.02em;margin:0 0 6px}
+.sec{padding:44px 0;border-top:1px solid var(--line)}
+.sub{color:var(--ink-3);font-family:var(--mono);font-size:.8rem;margin:0 0 26px}
+.proj{background:var(--card);border-radius:14px;padding:28px;margin:0 0 18px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:28px;align-items:center}
+.proj h3{font-family:var(--display);font-size:1.35rem;margin:0 0 4px;letter-spacing:-.02em}
+.state{font-family:var(--mono);font-size:.72rem;color:var(--teal);margin:0 0 14px}
+.proj p{color:var(--ink-2);margin:0 0 14px;font-size:.98rem}
+dl{margin:0;display:grid;grid-template-columns:max-content 1fr;gap:6px 16px;font-size:.9rem}
+dt{font-family:var(--mono);font-size:.74rem;color:var(--ink-3);padding-top:3px}
+dd{margin:0;color:var(--ink)}
+.shot{background:var(--bg);border-radius:10px;padding:14px;font-family:var(--mono);font-size:.68rem;color:var(--ink-3)}
+.shot .top{display:flex;gap:6px;margin-bottom:12px}
+.shot .top i{width:8px;height:8px;border-radius:50%;background:#2E2E34}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 10px;border-radius:6px;background:var(--card);margin-bottom:6px;color:var(--ink-2)}
+.pill{padding:2px 8px;border-radius:99px;background:rgba(2,144,206,.16);color:#6CC4EE}
+.pill.g{background:rgba(253,201,80,.14);color:var(--gold)}
+.cap{margin:10px 0 0;text-align:center}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:6px}
+.tile{background:var(--card);border-radius:6px;padding:10px;color:var(--ink-2)}
+.tile b{display:block;font-family:var(--display);font-size:1.1rem;color:var(--ink);font-weight:700}
+.note{background:var(--card);border-radius:14px;padding:24px 28px;color:var(--ink-2);font-size:.98rem}
+.note strong{color:var(--ink);font-weight:600}
+footer{padding:36px 0 60px;color:var(--ink-3);font-family:var(--mono);font-size:.76rem;border-top:1px solid var(--line);margin-top:20px}
+.proj.solo{grid-template-columns:1fr}
+@media (max-width:720px){.kicker{font-size:.72rem;letter-spacing:0;white-space:nowrap}dl{grid-template-columns:1fr;gap:2px 0}dt{padding-top:10px}.pill{white-space:nowrap}.proj{grid-template-columns:1fr;padding:22px}nav a{margin-left:14px}.hero{padding:44px 0 36px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="word">ChalksAlvino<span>.com</span></div>
+    <nav><a href="#work">Work</a><a href="#source">Source</a><a href="#contact">Contact</a></nav>
+  </header>
+
+  <section class="hero">
+    <p class="kicker">Green Tech Solutions · Green Kodes · Konflu</p>
+    <h1>Senior Solutions Architect <em>and AI Engineer</em>.</h1>
+    <p class="lede">Chalks Alvino is based in Lima, Peru, and has more than 13 years in enterprise IT infrastructure, including time at VMware. He founded Green Tech Solutions, where he designs and implements mission-critical environments. He also builds software with AI coding agents: the products of Green Kodes, the infrastructure software of Konflu, and a personal control tower that governs those agents.</p>
+    <a class="btn primary" href="#work">See the work</a>
+    <a class="btn ghost" href="https://chalksalvino.com">Read the blog</a>
+    <a class="btn ghost" href="https://www.linkedin.com/in/chalksalvino">LinkedIn</a>
+  </section>
+
+  <section class="sec" id="work">
+    <h2>What he is building</h2>
+    <p class="sub">Four initiatives.</p>
+
+    <article class="proj">
+      <div>
+        <h3>Green Kodes</h3>
+        <p class="state">In active development</p>
+        <p>A software company that builds its own products. One codebase, a shared design system and the apps listed below.</p>
+        <dl>
+          <dt>Role</dt><dd>Founder, architecture and development</dd>
+          <dt>Live</dt><dd>Portal (sign-in and app launcher), CRM, ERP, CPQ (quotes for IT pre-sales), Sites (multi-site CMS), Engineering Portal (internal catalog and documentation)</dd>
+          <dt>In development</dt><dd>Identity (users, organizations, access and audit), Integrations (connections to external providers), Cerebrro (company tasks, messaging and an assistant over company documents), Komppra (e-commerce)</dd>
+          <dt>Planned</dt><dd>PSM (professional services and support desk management), Vibbra (tools for content creators), Professional Profile (job applications with LinkedIn integration)</dd>
+          <dt>Stack</dt><dd>TypeScript, React, Node.js, PostgreSQL, Turborepo</dd>
+        </dl>
+      </div>
+      <div class="shot" aria-label="How the Green Kodes pieces fit together">
+        <div class="top"><i></i><i></i><i></i></div>
+        <div class="row"><span>Identity</span><span class="pill g">identity manager</span></div>
+        <div class="row"><span>Integrations</span><span class="pill g">connectors</span></div>
+        <div class="row"><span>Portal</span><span class="pill">sign-on and app launcher</span></div>
+        <div class="row"><span>CRM · ERP · CPQ</span><span class="pill">suite apps</span></div>
+        <div class="row"><span>Sites</span><span class="pill">CMS</span></div>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div>
+        <h3>Chalks Alvino Platform</h3>
+        <p class="state">In daily use · working name</p>
+        <p>A personal control tower for AI-assisted development. One place from which a single developer directs coding agents and the work they do: rules, approval gates, a decision log and the real state of every repository. It is designed to direct more than one coding agent.</p>
+        <dl>
+          <dt>Role</dt><dd>Author</dd>
+          <dt>Scope</dt><dd>Agent harness, skills and plugins, control portal, decision log</dd>
+          <dt>Stack</dt><dd>Python, FastAPI, React</dd>
+        </dl>
+      </div>
+      <div class="shot" aria-label="Delivery stages and their approval status">
+        <div class="top"><i></i><i></i><i></i></div>
+        <div class="row"><span>intent</span><span class="pill">approved</span></div>
+        <div class="row"><span>spec</span><span class="pill">approved</span></div>
+        <div class="row"><span>plan</span><span class="pill g">waiting for approval</span></div>
+        <div class="row"><span>build and verify</span><span>—</span></div>
+      </div>
+    </article>
+
+    <article class="proj">
+      <div>
+        <h3>Konflu</h3>
+        <p class="state">In development</p>
+        <p>An infrastructure software company. It brings more than 13 years of enterprise infrastructure experience, including time at VMware, to building scalable alternatives and solutions in virtualization, Kubernetes and AI infrastructure for SMB, mid-market and enterprise customers worldwide, starting with Latin America.</p>
+        <dl>
+          <dt>Role</dt><dd>Founder</dd>
+          <dt>Solutions</dt><dd>Virtualization, Kubernetes, AI and infrastructure software</dd>
+        </dl>
+      </div>
+      <div class="shot"><p class="cap" style="margin:26px 0">Details on request</p></div>
+    </article>
+
+    <article class="proj">
+      <div>
+        <h3>Green Tech Solutions</h3>
+        <p class="state">Operating since 2019</p>
+        <p>The IT services business, and the one that sustains everything else on this page. Its specialty is IT infrastructure, virtualization above all, mainly on VMware and Nutanix. It designs and implements mission-critical environments, and is the first company to run the Green Kodes suite in its daily operations.</p>
+        <dl>
+          <dt>Role</dt><dd>Founder and Senior Solutions Architect</dd>
+          <dt>Today</dt><dd>Virtualization, private and hybrid cloud, backup, storage and networking</dd>
+          <dt>Technologies</dt><dd>VMware, Nutanix, Dell EMC, HPE, AWS, Fortinet, Veeam</dd>
+          <dt>Next</dt><dd>AI services: private AI infrastructure and local LLMs, custom systems for companies, and AI training and adoption</dd>
+        </dl>
+      </div>
+      <div class="shot">
+        <div class="row"><span>in business since</span><span>2019</span></div>
+        <div class="row"><span>Green Kodes suite</span><span class="pill">first tenant</span></div>
+      </div>
+    </article>
+  </section>
+
+  <section class="sec" id="source">
+    <h2>About the source code</h2>
+    <p class="sub">Why the repositories are not linked here.</p>
+    <div class="note">
+      <p style="margin:0 0 10px"><strong>The code is private.</strong> These are products in development, so the repositories, architecture and roadmap stay closed for now.</p>
+      <p style="margin:0"><strong>A walkthrough is available on request.</strong> He is glad to show the products running and to talk through how they are built.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="contact">
+    <h2>Contact</h2>
+    <p class="sub">The fastest way to reach him.</p>
+    <a class="btn primary" href="https://www.linkedin.com/in/chalksalvino">LinkedIn</a>
+    <a class="btn ghost" href="https://github.com/chalksalvino">GitHub</a>
+    <a class="btn ghost" href="https://chalksalvino.com">chalksalvino.com</a>
+  </section>
+
+  <footer>© 2026 Chalks Alvino · No trackers, no external requests</footer>
+</div>
+</body>
+</html>
