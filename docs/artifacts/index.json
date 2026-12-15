@@ -1,0 +1,14 @@
+{
+ "read_on": "2026-12-15",
+ "note": "Índice de los artefactos de este repo que viven en git (intent artifact-registry de chalksalvino-platform, regla R2). Cada path es una carpeta con HTML versionados y debe existir en la rama principal; lo comprueba check_artifacts_live_in_git.py del plugin awareness.",
+ "artifacts": [
+  {
+   "title": "index.html",
+   "path": "index.html",
+   "kind": "other",
+   "date": null,
+   "decision": null,
+   "claude_url": null
+  }
+ ]
+}
